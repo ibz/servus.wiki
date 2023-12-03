@@ -1,4 +1,3 @@
-* ability to save drafts (NIP 23 kind `30024`)
 * remove duplication .md versus .json
 * ability to install a theme (NIP 78 kind `30078`)
 * ability to reload externally managed certificates
