@@ -1,4 +1,3 @@
-* ability to create pages
 * ability to upload resources
 * support message kind `1` events (short status updates)
 * ability to install a theme (NIP 78 kind `30078`)
