@@ -1,4 +1,5 @@
 * install default theme when creating a site
+* support unsigned content
 * ability to delete notes
 * manage site data (NIP-78)
 * file manager
