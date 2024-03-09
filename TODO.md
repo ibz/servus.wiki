@@ -1,3 +1,4 @@
+* store all notes in a single file
 * install default theme when creating a site
 * support unsigned content
 * ability to delete notes
