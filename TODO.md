@@ -1,6 +1,5 @@
-* store all notes in a single file
-* install default theme when creating a site
 * support unsigned content
+* install default theme when creating a site
 * ability to delete notes
 * manage site data (NIP-78)
 * file manager
