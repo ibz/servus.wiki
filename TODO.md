@@ -1,4 +1,3 @@
-* ability to delete notes
 * manage site data (NIP-78)
 * file manager
 * ability to import tweets (Twitter dump file?)
