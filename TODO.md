@@ -1,4 +1,3 @@
-* unify Page/Post/Note in `render()`
 * merge extra config
 * replace parsing library
 * fix drafts
