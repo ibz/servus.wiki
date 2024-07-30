@@ -1,4 +1,5 @@
 * unify Page/Post/Note in `render()`
+* merge extra config
 * replace parsing library
 * fix drafts
 * ability to import tweets (Twitter dump file?)
