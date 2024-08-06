@@ -1,5 +1,4 @@
 * merge extra config
-* replace parsing library
 * fix drafts
 * ability to import tweets (Twitter dump file?)
 * ability to connect to other relays and discover events and auto-import them
