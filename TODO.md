@@ -1,4 +1,3 @@
-* merge extra config
 * fix drafts
 * fix ??? date missing
 * theme switcher
