@@ -1,8 +1,8 @@
+* HTTP API tests
+* theme switcher
 * fix drafts
 * comments
-* bring back NIP-96
-* theme switcher
-* ability to import tweets (Twitter dump file?)
+* ability to import tweets (Twitter dump file?) and IG
 * ability to connect to other relays and discover events and auto-import them
 * ability to push events to other relays
 * ability to reload externally managed certificates
