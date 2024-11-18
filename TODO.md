@@ -1,6 +1,4 @@
 * HTTP API tests
-* theme switcher
-* create "index" page automatically
 * fix drafts
 * comments
 * ability to import tweets (Twitter dump file?) and IG
