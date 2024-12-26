@@ -1,5 +1,4 @@
 * HTTP API tests
-* fix drafts
 * comments
 * ability to import tweets (Twitter dump file?) and IG
 * ability to connect to other relays and discover events and auto-import them
