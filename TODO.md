@@ -1,4 +1,3 @@
-* validate themes
 * HTTP API tests
 * fix drafts
 * comments
