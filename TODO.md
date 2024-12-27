@@ -1,4 +1,6 @@
-* HTTP API tests
+* Blossom API tests
+* NIP-96 API tests
+* rendering tests
 * comments
 * ability to import tweets (Twitter dump file?) and IG
 * ability to connect to other relays and discover events and auto-import them
