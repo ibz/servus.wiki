@@ -1,4 +1,7 @@
 * theme config from admin
+* unify posts & pages?
+* do we still want to load non-events?
+* Nostr relay tests
 * Blossom API tests
 * NIP-96 API tests
 * rendering tests
