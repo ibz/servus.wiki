@@ -1,4 +1,3 @@
-* 't' tag for pages?
 * theme config from admin
 * Nostr relay tests
 * Blossom API tests
