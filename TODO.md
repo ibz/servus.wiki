@@ -1,5 +1,4 @@
 * theme config from admin
-* Nostr relay tests
 * Blossom API tests
 * NIP-96 API tests
 * rendering tests
