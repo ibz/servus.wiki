@@ -1,3 +1,4 @@
+* load unsigned pages
 * theme config from admin
 * Blossom API tests
 * NIP-96 API tests
