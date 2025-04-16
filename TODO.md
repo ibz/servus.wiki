@@ -1,4 +1,5 @@
-* theme config from admin
+* admin: `/domain`
+* edit theme config on theme change
 * some way to have `base_url` set when testing locally?
 * Blossom API tests
 * NIP-96 API tests
