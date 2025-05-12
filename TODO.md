@@ -1,8 +1,7 @@
-* fix admin layout
-* fix release build
-* edit theme config on theme change
 * Blossom API tests
 * NIP-96 API tests
+* fix release build
+* edit theme config on theme change
 * comments
 * ability to import tweets (Twitter dump file?) and IG
 * ability to connect to other relays and discover events and auto-import them
