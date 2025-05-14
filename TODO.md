@@ -2,6 +2,7 @@
 * drop NIP-96
 * fix release build
 * NIP-05
+* lightning redirect
 * edit theme config on theme change
 * comments
 * ability to import tweets (Twitter dump file?) and IG
