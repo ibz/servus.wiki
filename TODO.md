@@ -1,5 +1,3 @@
-* Blossom API tests
-* drop NIP-96
 * fix release build
 * NIP-05
 * lightning redirect
