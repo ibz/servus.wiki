@@ -2,11 +2,13 @@
 
 * lightning redirect
 * edit theme config on theme change
+* import tweets (Twitter dump file?) and IG
 
 ## v0.2+
 * comments
-* ability to import tweets (Twitter dump file?) and IG
-* ability to connect to other relays and discover events and auto-import them
-* ability to push events to other relays
+* connect to other relays to discover events
+* push events to other relays
+
+## small but low priority
 * ability to reload externally managed certificates
-* support paywalled posts
+* paywalled posts
