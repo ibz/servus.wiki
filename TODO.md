@@ -1,5 +1,3 @@
-* fix release build
-* NIP-05
 * lightning redirect
 * edit theme config on theme change
 * comments
