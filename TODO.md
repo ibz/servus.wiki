@@ -1,6 +1,5 @@
 ## v0.1+
 
-* lightning redirect
 * edit theme config on theme change
 * import tweets (Twitter dump file?) and IG
 
