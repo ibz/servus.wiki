@@ -1,7 +1,8 @@
 ## v0.1+
 
 * edit theme config on theme change
-* import more themes
+* valid themes vs all themes import
+* more valid themes
 * import tweets (Twitter dump file?) and IG
 
 ## v0.2+
