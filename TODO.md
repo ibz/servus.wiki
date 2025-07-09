@@ -1,7 +1,6 @@
 ## v0.1+
 
 * edit theme config on theme change
-* more valid themes
 * import tweets (Twitter dump file?) and IG
 
 ## v0.2+
@@ -9,6 +8,7 @@
 * connect to other relays to discover events
 * push events to other relays
 
-## small but low priority
+## sometime / any time
+* more valid themes
 * ability to reload externally managed certificates
 * paywalled posts
