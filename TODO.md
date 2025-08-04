@@ -4,9 +4,12 @@
 * import tweets (Twitter dump file?) and IG
 
 ## v0.2+
-* comments
+
 * connect to other relays to discover events
 * push events to other relays
+* "data lake" - collect events I am interested in, not just my own events
+* scripting (Ruby? Lua?)
+* comments
 
 ## sometime / any time
 * more valid themes
