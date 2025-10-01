@@ -2,6 +2,7 @@
 
 * some way to save theme config while trying different themes
 * import tweets (Twitter dump file?) and IG
+* choose theme (suggest) when new site created
 
 ## v0.2+
 
