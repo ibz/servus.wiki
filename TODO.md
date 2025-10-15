@@ -1,6 +1,5 @@
 ## v0.1+
 
-* import tweets (Twitter dump file?)
 * choose theme (suggest) when new site created
 
 ## v0.2+
