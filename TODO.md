@@ -1,6 +1,9 @@
 ## v0.1+
 
-* choose theme (suggest) when new site created
+* suggest linkita theme when importing Twitter (and make it work!)
+* configure site "/" to point to "/pictures" and do that for zallery
+* do not import Twitter replies
+* generate key pair when creating site
 
 ## v0.2+
 
