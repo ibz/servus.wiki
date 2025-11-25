@@ -1,6 +1,6 @@
 ## v0.1+
 
-* suggest linkita theme when importing Twitter (and make it work!)
+* suggest linkita theme when importing Twitter (and make it work!) - need to implement `path` for `read_data`
 * configure site "/" to point to "/pictures" and do that for zallery
 * do not import Twitter replies
 
