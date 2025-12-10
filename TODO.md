@@ -1,7 +1,5 @@
 ## v0.1+
 
-* suggest linkita theme when importing Twitter
-* do not import Twitter replies
 * configure site "/" to point to "/pictures" and do that for zallery and to "/notes" and do that for linkita
 
 ## v0.2+
