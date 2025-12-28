@@ -1,5 +1,7 @@
 ## v0.1+
 
+* pagination
+
 ## v0.2+
 
 * connect to other relays to discover events
