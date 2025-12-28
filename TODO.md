@@ -1,7 +1,5 @@
 ## v0.1+
 
-* configure site "/" to point to "/pictures" and do that for zallery and to "/notes" and do that for linkita
-
 ## v0.2+
 
 * connect to other relays to discover events
