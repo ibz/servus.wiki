@@ -1,6 +1,6 @@
 ## v0.1+
 
-* pagination
+* pagination (make it work for linkita, then implement it in zallery as well)
 
 ## v0.2+
 
