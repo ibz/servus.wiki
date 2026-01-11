@@ -1,5 +1,6 @@
 ## v0.1+
 
+* update docs: config, template functions & filter
 * pagination (make it work for linkita, then implement it in zallery as well)
 
 ## v0.2+
